@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cruje Ops · MVP</title>
+    <style>
+      :root{--bg:#0e1117;--card:#151927;--muted:#98a2b3;--fg:#e5e7eb;--line:#23283b;--accent:#60a5fa;--good:#34d399;--bad:#f87171;}
+      *{box-sizing:border-box}
+      body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial}
+      a{color:var(--fg);text-decoration:none}
+      .wrap{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+      .side{background:linear-gradient(180deg,#0f1320, #0e1117);border-right:1px solid var(--line);padding:18px}
+      .brand{font-weight:700;font-size:20px;margin-bottom:12px}
+      .nav a{display:block;padding:10px 12px;border-radius:10px;color:#cbd5e1;margin:4px 0;border:1px solid transparent}
+      .nav a:hover{border-color:#2a3150;background:#121626}
+      .main{padding:20px}
+      .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+      h1{margin:0 0 6px 0;font-size:26px}
+      h2{margin:0 0 10px 0;font-size:18px;color:var(--muted)}
+      label{font-size:12px;color:var(--muted)}
+      input, select, textarea{width:100%;background:#0b0f1a;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:6px}
+      button{background:#111827;border:1px solid var(--line);color:var(--fg);padding:10px 14px;border-radius:10px;cursor:pointer}
+      button.primary{background:linear-gradient(135deg,#0891b2,#3b82f6);border:none}
+      button.ghost{background:transparent;border:1px dashed var(--line)}
+      table{width:100%;border-collapse:collapse}
+      th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left}
+      th{color:var(--muted)}
+      .row{display:grid;grid-template-columns:repeat(12,1fr);gap:10px}
+      .col-3{grid-column:span 3}.col-4{grid-column:span 4}.col-6{grid-column:span 6}.col-12{grid-column:span 12}
+      .right{display:flex;justify-content:flex-end;gap:8px}
+      .pill{padding:2px 8px;border-radius:999px;background:#1b2135;color:#9db1ff;border:1px solid #2b3352;font-size:12px}
+      .muted{color:var(--muted)}
+      @media (max-width: 980px){.wrap{grid-template-columns:1fr}.side{position:sticky;top:0} .row{grid-template-columns:1fr} .col-3,.col-4,.col-6{grid-column:span 1} }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
