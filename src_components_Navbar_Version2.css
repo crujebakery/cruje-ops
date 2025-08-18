@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  background: #fcf6e6;
+  padding: 12px 32px;
+  box-shadow: 0 2px 8px rgba(200, 170, 120, 0.07);
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.navbar-logo {
+  margin-right: 16px;
+}
+
+.logo-img {
+  height: 48px;
+  width: auto;
+  border-radius: 12px;
+  background: none;
+}
+
+.navbar-title .brand-name {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #a67c52;
+  margin-right: 40px;
+  letter-spacing: 1px;
+}
+
+.navbar-links a {
+  margin: 0 10px;
+  color: #8a6d41;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #d8b17e;
+}
